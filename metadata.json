@@ -1,0 +1,8 @@
+{
+  "name": "Copiloto Financeiro",
+  "description": "Seu consultor financeiro pessoal, empático e inteligente.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
